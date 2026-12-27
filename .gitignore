@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+# Packet Tracer saves embed device passwords and Wi-Fi keys
+*.pkt
